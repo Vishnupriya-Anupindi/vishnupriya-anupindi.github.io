@@ -34,6 +34,9 @@ PhD thesis [Linear complexity of some sequences derived from hyperelliptic curve
 
 |       |                  |           |
 | ----- | ---------------- | --------- |
+| February 2026 | On homomorphic encryption using abelian groups |  [ADWiM 2026](https://indico.global/event/15623/sessions/22270/#20260227), Uni Graz, Austria |
+| February 2026 | Sum-free functions |  [ELAZ 2026](https://www.math.tugraz.at/~elsholtz/WWW/elaz2026/elaz-info.html), Strobl, Austria |
+| December 2025 | On homomorphic encryption using abelian groups | Seminar talk at URJC Móstoles |
 | March 2025 | Pseudorandom sequences from curves over finite fields. | [Number Theory Browning Group Working Seminar, ISTA, Austria](https://number-theory.pages.ist.ac.at/) |
 | February 2025 |  Properties of reduced digital nets | [Fifth Austrian Day of women in mathematics, TU Vienna, Austria](https://www.tuwien.at/en/mg/femma/adwim-2025) |
 | October 2024 | Pseudorandom sequences: Applications, quality measures and constructions. | Seminar talk in Prof. Le Gall's group , Nagoya University, Japan |
@@ -54,6 +57,9 @@ PhD thesis [Linear complexity of some sequences derived from hyperelliptic curve
 
 |       |                  |           |
 | ----- | ---------------- | --------- |
+| May 2026 | Eurocrypt: The Isogeny Club Brainstorm Days | Rome, Italy |
+| May 2026 | MaGIC | Borgo Lanciano, Italy |
+| March 2026 | Arizona Winter School | Tucson, USA |
 | September 2025 | Leuven Isogeny Days 6 | KU Leuven, Belgium |
 | May 2025 | Eurocrypt: The Isogeny Club Brainstorm Days | Madrid, Spain |
 | April 2025 | The SQIparty: A Workshop on Isogeny-Crypto | Lleida, Spain |
