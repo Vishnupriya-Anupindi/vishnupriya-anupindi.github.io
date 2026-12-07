@@ -8,7 +8,9 @@ layout: markdown
 
 |       |                  |
 | ----- | ---------------- |
-| Aug 2025 - current | Postdoc Research scientist at University of Cantabria, Santander, Spain. |
+| Nov 2026 - Present | Postdoc Research scientist at Otto-von-Guericke University, Magdeburg, Germany. |
+| Feb 2026 - Oct 2026 | Independent Research Period while completing EU work permit and residency formalities |
+| Aug 2025 - Jan 2026 | Postdoc Research scientist at University of Cantabria, Santander, Spain. |
 | Feb 2023 - May 2025 | Postdoc Research scientist at RICAM (Austrian Academy of Sciences), Linz, Austria. |
 | 2019 - Jan 2023 | PhD Research scientist at RICAM (Austrian Academy of Sciences), Linz, Austria. |
 
