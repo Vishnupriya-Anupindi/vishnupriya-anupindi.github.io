@@ -22,8 +22,8 @@ layout: markdown
     - October 2020 - February 2021, _Mathematics for Physics I (Analysis of one variable)_ in **German**.
 
 ## Organization
-
-- (Feb 2024) Chair organizer of the [**Fourth Austrian Day of Women in Mathematics (ADWiM)**](https://sites.google.com/view/adwim2024/home){target="_blank"} held in Linz from 21st - 22nd February 2024. The event was a huge success, with around 90 registered participants. 
+- (June 2026) Local organizer of the [**International Workshop on the Arithmetic of Finite Fields (WAIFI 2026)**](http://waifi.org/){target="_blank"} held in Santander from 3rd to 5th June 2026.
+- (Feb 2024) Chair organizer of the [**Fourth Austrian Day of Women in Mathematics (ADWiM)**](https://sites.google.com/view/adwim2024/home){target="_blank"} held in Linz from 21st to 22nd February 2024. The event was a huge success, with around 90 registered participants. 
 - (Feb 2023) Co-organizer of the [**Third Austrian Day of Women in Mathematics (ADWiM)**](https://sites.google.com/view/adwim-2023/home){target="_blank"}.
 
 - Executive committee member of [**Austrian Association of Women in Mathematics (A<sup>2</sup>WiM)**](https://www.a2wim.net/about){target="_blank"}.
