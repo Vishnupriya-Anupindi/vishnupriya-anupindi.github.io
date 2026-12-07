@@ -41,7 +41,7 @@ I am currently **on the academic job market!**
 🔗: [ORCID](https://orcid.org/0000-0002-5404-790X){target="_blank"}, [arXiv](https://arxiv.org/search/math?searchtype=author&query=Anupindi,+V){target="_blank"}, [Math Genealogy Project](https://www.genealogy.math.ndsu.nodak.edu/id.php?id=292695){target="_blank"}
 
 ## Preprints
-- **C. Kaspers, A. Polujan, F. J. Soto, A. Pott, D. G. Perez, V. Anupindi** (2026) _Nonvanishing flats of Boolean functions and higher-order sum-freedom_, (submitted) [arXiv](https://arxiv.org/abs/2612.07480){target="_blank"}
+- **C. Kaspers, A. Polujan, F. J. Soto, A. Pott, D. Gómez-Pérez, V. Anupindi** (2026) _Nonvanishing flats of Boolean functions and higher-order sum-freedom_, (submitted) [arXiv](https://arxiv.org/abs/2612.07480){target="_blank"}
 
 ## Publications
 
