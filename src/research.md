@@ -4,11 +4,13 @@ layout: markdown
 ---
 
 ## Preprints
-- **V. Anupindi, P. Kritzer** (2025) _Reduced digital nets_, (submitted) [arXiv](https://arxiv.org/abs/2501.13659){target="_blank"}
+- **C. Kaspers, A. Polujan, F. J. Soto, A. Pott, D. Gómez-Pérez, V. Anupindi** (2026) _Nonvanishing flats of Boolean functions and higher-order sum-freedom_, (submitted) [arXiv](https://arxiv.org/abs/2612.07480){target="_blank"}
 
 ## Publications
 
-- **V. Anupindi, P. Kritzer** (2025) _Column reduced digital nets._ Numerical Algorithms (2025). [link](https://doi.org/10.1007/s11075-025-02050-8){target="_blank"}
+- **V. Anupindi, P. Kritzer** (2026) _Reduced digital nets._ Monte Carlo and Quasi-Monte Carlo 2024. [doi:10.1007/978-3-032-10590-5_7](https://link.springer.com/chapter/10.1007/978-3-032-10590-5_7){target="_blank"},[arXiv](https://arxiv.org/abs/2501.13659){target="_blank"}
+
+- **V. Anupindi, P. Kritzer** (2025) _Column reduced digital nets._ Numerical Algorithms. [doi:10.1007/s11075-025-02050-8](https://link.springer.com/article/10.1007/s11075-025-02050-8){target="_blank"},[arXiv](https://arxiv.org/abs/2406.10850){target="_blank"}
 
 - **E. Agathocleous, V. Anupindi, A. Bachmayr, C. Martindale, R. Y. N. Nchiwo, M. Stanojkovski** (2024, online 2023) _On homomorphic encryption using abelian groups: Classical security analysis_, [doi:10.1007/978-3-031-52163-8](https://doi.org/10.1007/978-3-031-52163-8){target="_blank"}, [arXiv](https://arxiv.org/abs/2302.12867){target="_blank"}, [ePrint](https://eprint.iacr.org/2023/304){target="_blank"}
 
@@ -57,6 +59,8 @@ PhD thesis [Linear complexity of some sequences derived from hyperelliptic curve
 
 |       |                  |           |
 | ----- | ---------------- | --------- |
+| September 2026 | Pott 65, Finite Geometry, Combinatorics, Boolean Functions and their Links | OVGU Magdeburg, Germany |
+| September 2026 | Mathematics of Post-Quantum Cryptography | TUM Raitenhaslach, Germany |
 | May 2026 | Eurocrypt: The Isogeny Club Brainstorm Days | Rome, Italy |
 | May 2026 | MaGIC | Borgo Lanciano, Italy |
 | March 2026 | Arizona Winter School | Tucson, USA |
