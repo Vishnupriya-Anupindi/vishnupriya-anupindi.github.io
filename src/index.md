@@ -9,10 +9,10 @@ layout: markdown
 <img src="Vishnu_dp.jpg">
 </div>
 
-I am currently a **postdoc researcher in mathematics** at the [ _University of Cantabria_](https://web.unican.es/portal-investigador/departamentos/detalle-departamento?d=021){target="_blank"} in Santander, Spain, in the group [_Algorithmic Mathematics and Cryptography_](https://web.unican.es/portal-investigador/grupos/detalle-grupo?g=800).  
+I am currently a **postdoc researcher in mathematics** at the [ _Otto-von-Guericke University_](https://www.ovgu.de/unimagdeburg/en/){target="_blank"} in Magdeburg, Germany, in the group [_Discrete Mathematics_](https://math.ovgu.de/Institute/IAG/Diskrete+Mathematik.html){target="_blank"}.  
 
 
-Previously, I was a postdoc in the [ _Austrian Academy of Sciences, RICAM_](https://www.oeaw.ac.at/ricam/){target="_blank"} in Linz, in the research project [_Multivariate Algorithms and Quasi-Monte Carlo Methods_](https://www.oeaw.ac.at/ricam/research/groups/group-kritzer). 
+Previously, I was a postdoc in the [ _Algorithmic Mathematics and Cryptography_](https://web.unican.es/portal-investigador/grupos/detalle-grupo?g=800)){target="_blank"} at the University of Cantabria in Santander, Spain. I've also held a postdoc position at the [ _Austrian Academy of Sciences, RICAM_](https://www.oeaw.ac.at/ricam/){target="_blank"} in Linz, Austria, in the research project [_Multivariate Algorithms and Quasi-Monte Carlo Methods_](https://www.oeaw.ac.at/ricam/research/groups/group-kritzer). 
 
 <div class="container md:hidden drop-shadow-xl">
 <img class="mx-auto max-w-[12em]" src="Vishnu_dp.jpg">
@@ -34,18 +34,20 @@ I am currently **on the academic job market!**
 ## Contact
 
 <small>
-📧: vishnupriya.anupindi@unican.es
+📧: vishnupriya.anupindi@ovgu.de
 </small>
 
 ## Profiles
 🔗: [ORCID](https://orcid.org/0000-0002-5404-790X){target="_blank"}, [arXiv](https://arxiv.org/search/math?searchtype=author&query=Anupindi,+V){target="_blank"}, [Math Genealogy Project](https://www.genealogy.math.ndsu.nodak.edu/id.php?id=292695){target="_blank"}
 
 ## Preprints
-- **V. Anupindi, P. Kritzer** (2025) _Reduced digital nets_, (submitted) [arXiv](https://arxiv.org/abs/2501.13659){target="_blank"}
+- **C. Kaspers, A. Polujan, F. J. Soto, A. Pott, D. G. Perez, V. Anupindi** (2026) _Nonvanishing flats of Boolean functions and higher-order sum-freedom_, (submitted) [arXiv](https://arxiv.org/abs/2612.07480){target="_blank"}
 
 ## Publications
 
-- **V. Anupindi, P. Kritzer** (2025) _Column reduced digital nets._ Numerical Algorithms (2025). [link](https://doi.org/10.1007/s11075-025-02050-8){target="_blank"}
+- **V. Anupindi, P. Kritzer** (2026) _Reduced digital nets._ Monte Carlo and Quasi-Monte Carlo 2024. [doi:10.1007/978-3-032-10590-5_7](https://link.springer.com/chapter/10.1007/978-3-032-10590-5_7){target="_blank"},[arXiv](https://arxiv.org/abs/2501.13659){target="_blank"}
+
+- **V. Anupindi, P. Kritzer** (2025) _Column reduced digital nets._ Numerical Algorithms. [doi:10.1007/s11075-025-02050-8](https://link.springer.com/article/10.1007/s11075-025-02050-8){target="_blank"},[arXiv](https://arxiv.org/abs/2406.10850){target="_blank"}
 
 - **E. Agathocleous, V. Anupindi, A. Bachmayr, C. Martindale, R. Y. N. Nchiwo, M. Stanojkovski** (2024, online 2023) _On homomorphic encryption using abelian groups: Classical security analysis_, [doi:10.1007/978-3-031-52163-8](https://doi.org/10.1007/978-3-031-52163-8){target="_blank"}, [arXiv](https://arxiv.org/abs/2302.12867){target="_blank"}, [ePrint](https://eprint.iacr.org/2023/304){target="_blank"}
 
