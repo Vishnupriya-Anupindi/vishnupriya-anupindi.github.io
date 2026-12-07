@@ -12,7 +12,7 @@ layout: markdown
 I am currently a **postdoc researcher in mathematics** at the [ _Otto-von-Guericke University_](https://www.ovgu.de/unimagdeburg/en/){target="_blank"} in Magdeburg, Germany, in the group [_Discrete Mathematics_](https://math.ovgu.de/Institute/IAG/Diskrete+Mathematik.html){target="_blank"}.  
 
 
-Previously, I was a postdoc in the [ _Algorithmic Mathematics and Cryptography_](https://web.unican.es/portal-investigador/grupos/detalle-grupo?g=800)){target="_blank"} at the University of Cantabria in Santander, Spain. I've also held a postdoc position at the [ _Austrian Academy of Sciences, RICAM_](https://www.oeaw.ac.at/ricam/){target="_blank"} in Linz, Austria, in the research project [_Multivariate Algorithms and Quasi-Monte Carlo Methods_](https://www.oeaw.ac.at/ricam/research/groups/group-kritzer). 
+Previously, I was a postdoc in the [ _Algorithmic Mathematics and Cryptography_](https://web.unican.es/portal-investigador/grupos/detalle-grupo?g=800){target="_blank"} at the University of Cantabria in Santander, Spain. I've also held a postdoc position at the [ _Austrian Academy of Sciences, RICAM_](https://www.oeaw.ac.at/ricam/){target="_blank"} in Linz, Austria, in the research project [_Multivariate Algorithms and Quasi-Monte Carlo Methods_](https://www.oeaw.ac.at/ricam/research/groups/group-kritzer). 
 
 <div class="container md:hidden drop-shadow-xl">
 <img class="mx-auto max-w-[12em]" src="Vishnu_dp.jpg">
